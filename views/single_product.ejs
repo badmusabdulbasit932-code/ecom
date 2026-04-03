@@ -1,0 +1,19 @@
+<%- include("./layouts/header.ejs") %>
+    <main class="product-details">
+        <img src=" <%= product.image %> " alt="Product" />
+        <h2> <%= product.name %> </h2>
+        <p class="price"> <%= product.price %> </p>
+        <p class="desc"><%= product.description %></p>
+        <p class="category"> <%= product.category %> </p>
+        
+        <% if (adminSession && adminSession === product.admin.tostring()) { %>
+
+            <a href="/products/<%= product._id %>/edit">Edit product</a>
+            <form method="post" action="/products/<%= product._id %>?_method=DELETE" onsubmit="return confirm('Are you sure you want to delete this product')">
+                <button type="submit">Delete Product</button>
+            </form>
+       <% } %>
+
+            
+    </main>
+    <%- include("./layouts/footer.ejs") %>

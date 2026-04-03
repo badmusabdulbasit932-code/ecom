@@ -1,0 +1,143 @@
+[
+    {
+      "id": "P001-23A9F",
+      "name": "Wireless Bluetooth Headphones",
+      "price": 19999,
+      "category": "Electronics",
+      "image": "https://ng.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/87/0287814/1.jpg?2648"
+    },
+    {
+      "id": "P002-8B1C2",
+      "name": "Men's Classic Leather Wallet",
+      "price": 8500,
+      "category": "Fashion",
+      "image": "https://m.media-amazon.com/images/I/814Zett0N9L._AC_UY1100_.jpg"
+    },
+    {
+      "id": "P003-77A4E",
+      "name": "Stainless Steel Water Bottle - 1L",
+      "price": 4500,
+      "category": "Home & Kitchen",
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8"
+    },
+    {
+      "id": "P004-91E2F",
+      "name": "Smart Fitness Band",
+      "price": 16500,
+      "category": "Electronics",
+      "image": "https://pricesnow.com.ng/wp-content/uploads/2019/07/1-19107.jpg"
+    },
+    {
+      "id": "P005-5C8A7",
+      "name": "Cotton Duvet Set (6x6)",
+      "price": 18500,
+      "category": "Home & Kitchen",
+      "image": "https://ng.jumia.is/4lL-CT_Tv4x20bu0hdMsXCxxrHw=/fit-in/500x500/filters:fill(white)/product/71/666663/1.jpg?7704"
+    },
+    {
+      "id": "P006-AD29E",
+      "name": "Women's Casual Sneakers",
+      "price": 12500,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+    },
+    {
+      "id": "P007-3F2D1",
+      "name": "USB-C Fast Charger 25W",
+      "price": 7500,
+      "category": "Electronics",
+      "image": "https://i.ebayimg.com/images/g/S5gAAOSwirxiF6iA/s-l400.jpg"
+    },
+    {
+      "id": "P008-62BFA",
+      "name": "Ceramic Dinner Plate Set (6pcs)",
+      "price": 9800,
+      "category": "Home & Kitchen",
+      "image": "https://good-homes.in/cdn/shop/files/CEL-FEA-DS27-AMZ-1_800x.jpg?v=1716188079"
+    },
+    {
+      "id": "P009-BE741",
+      "name": "Men’s Analog Wrist Watch",
+      "price": 21500,
+      "category": "Fashion",
+      "image": "https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/54/3590514/1.jpg?9302"
+    },
+    {
+      "id": "P010-CC821",
+      "name": "Portable Rechargeable Fan",
+      "price": 16500,
+      "category": "Electronics",
+      "image": "https://solarenergysupplystores.com/wp-content/uploads/2025/11/Century-8-inches-Rechargable-fan-with-wall-mount-and-clip-function.jpg"
+    },
+    {
+      "id": "P011-229B9",
+      "name": "Non-stick Frying Pan - 28cm",
+      "price": 7200,
+      "category": "Home & Kitchen",
+      "image": "https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/76/4835633/1.jpg?5119"
+    },
+    {
+      "id": "P012-F17AE",
+      "name": "Wireless Mouse & Keyboard Combo",
+      "price": 10500,
+      "category": "Electronics",
+      "image": "https://m.media-amazon.com/images/I/71bVDlA7asL._AC_SL1500_.jpg"
+    },
+    {
+      "id": "P013-6A93C",
+      "name": "Men’s Polo T-shirt",
+      "price": 6500,
+      "category": "Fashion",
+      "image": "https://waziri.ng/wp-content/uploads/2023/12/Quality-Polo-T-Shirts-for-Men.jpg"
+    },
+    {
+      "id": "P014-9B882",
+      "name": "Women’s Handbag Set (3-in-1)",
+      "price": 18900,
+      "category": "Fashion",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLsWrCcMui9lYy379tTPxq0NgfjxrDSK2oSg&s"
+    },
+    {
+      "id": "P015-15A6E",
+      "name": "LED Desk Lamp with Touch Control",
+      "price": 9400,
+      "category": "Electronics",
+      "image": "https://m.media-amazon.com/images/I/71zoqKE6POL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": "P016-EEB91",
+      "name": "Stainless Steel Cutlery Set (24pcs)",
+      "price": 11700,
+      "category": "Home & Kitchen",
+      "image": "https://www.jolliman.co.uk/csp/jol/web/products/opt2/800X1100/JN1034.jpg"
+    },
+    {
+      "id": "P017-11F5D",
+      "name": "Bluetooth Portable Speaker",
+      "price": 14500,
+      "category": "Electronics",
+      "image": "https://www.bengadgets.com.ng/wp-content/uploads/2022/10/ext2.jpg"
+    },
+    {
+      "id": "P018-5D821",
+      "name": "Men’s Running Shoes",
+      "price": 16800,
+      "category": "Fashion",
+      "image": "https://cdn.mos.cms.futurecdn.net/KLJc2mBTPjopkmhQX94nf9.jpg"
+    },
+    {
+      "id": "P019-A3D42",
+      "name": "Electric Kettle - 2L",
+      "price": 8900,
+      "category": "Home & Kitchen",
+      "image": "https://i5.walmartimages.com/seo/Cikuci-2L-Electric-Kettle-Stainless-Steel-Interior-Tea-Kettle-1500W-Water-Boiler-with-Auto-Shut-Off-Boil-Dry-Protection_55df9749-9e62-4ffc-b788-d8d37d105317.38e578e481ff8fa6f18ce8cc8eb0198c.jpeg"
+    },
+    {
+      "id": "P020-0F3B2",
+      "name": "Mini Tripod Stand for Phones",
+      "price": 5200,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1593642634315-48f5414c3ad9"
+    }
+  ]
+  

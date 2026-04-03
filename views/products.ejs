@@ -1,0 +1,17 @@
+<%- include("./layouts/header.ejs") %>
+    <main class="products">
+        <% products.forEach((product, index) => { %>
+            <article class="product">
+                <img src="<%= product.image %>" alt="">
+                <h3><%= product.name%></h3>
+                <div class="flex">
+                    <p class="price"><%= product.price %></p>
+                    <p class="category"><%= product.category%></p>
+                </div>
+                <a href="/products/<%= product.id%>">View product</a>
+            </article>
+       <% }) %>
+        
+    
+    </main>
+    <%- include("./layouts/footer.ejs") %>
