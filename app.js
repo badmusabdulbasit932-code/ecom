@@ -27,7 +27,7 @@ app.use((req, res, next) => {
     res.locals.adminSession = req.session.adminId;
     next();
 })
-mongoose.connect("mongodb://localhost:27017/ecommerce")
+mongoose.connect("mongodb+srv://badmusabdulbasit932_db_user:geegstackecom@ecom.abomlsh.mongodb.net/?appName=ecom")
 .then(() => {
     console.log("Database connected successfully....");
 })
